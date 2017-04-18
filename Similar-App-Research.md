@@ -13,3 +13,12 @@ Status: Working. Last update: 2016 OCT
 **Cons**
 * Can't resize
 * Can't identify user, doesn't record name or combine users
+
+### Barc
+
+https://twitter.com/barcchat?lang=en
+
+Status: Broken
+
+https://www.youtube.com/watch?v=JiQ_MAMjaxs
+
